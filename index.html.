@@ -1,0 +1,217 @@
+<meta charset="UTF-8">
+<header class="header">
+    <a href="#home" class="logo">
+        TOIBASTAR
+        <span>GIFT STUDIO</span>
+    </a>
+
+    <nav class="navigation">
+        <a href="#home">Главная</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О компании</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+
+    <a href="#contacts" class="header-button">Заказать</a>
+</header>
+
+
+<main>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="subtitle">ПОДАРКИ С ЛЮБОВЬЮ И ЗАБОТОЙ</p>
+
+            <h1>
+                Создаём<br>
+                подарки<br>
+                <span>с душой</span>
+            </h1>
+
+            <p class="hero-description">
+                Подарочные корзины для особенных событий.
+                Красивое оформление, внимание к деталям
+                и приятные эмоции для ваших близких.
+            </p>
+
+            <a href="#catalog" class="main-button">
+                Смотреть каталог →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="static/basket.jpg" alt="Подарочная корзина">
+        </div>
+
+    </section>
+
+
+    <section class="advantages">
+
+        <div class="advantage">
+            <span>✦</span>
+            <p>Красивое оформление</p>
+        </div>
+
+        <div class="advantage">
+            <span>✦</span>
+            <p>Индивидуальный подход</p>
+        </div>
+
+        <div class="advantage">
+            <span>✦</span>
+            <p>Для важных событий</p>
+        </div>
+
+    </section>
+
+
+    <section class="catalog" id="catalog">
+
+        <div class="section-title">
+            <p class="subtitle">НАША КОЛЛЕКЦИЯ</p>
+            <h2>Каталог подарков</h2>
+            <p>Выберите подарок, который порадует ваших близких</p>
+        </div>
+
+
+        <div class="catalog-grid">
+
+            <div class="product-card">
+                <img src="static/basket1.jpg" alt="Подарочная корзина Classic">
+
+                <div class="product-content">
+                    <h3>Classic</h3>
+                    <p>Элегантный подарок для любого события</p>
+                    <a href="#contacts">Узнать подробнее →</a>
+                </div>
+            </div>
+
+
+            <div class="product-card">
+                <img src="static/basket2.jpg" alt="Подарочная корзина Premium">
+
+                <div class="product-content">
+                    <h3>Premium</h3>
+                    <p>Особенный подарок для близких людей</p>
+                    <a href="#contacts">Узнать подробнее →</a>
+                </div>
+            </div>
+
+
+            <div class="product-card">
+                <img src="static/basket3.jpg" alt="Подарочная корзина Exclusive">
+
+                <div class="product-content">
+                    <h3>Exclusive</h3>
+                    <p>Индивидуальное оформление корзины</p>
+                    <a href="#contacts">Узнать подробнее →</a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="about" id="about">
+
+        <div class="about-image">
+            <img src="static/mama.jpg" alt="Самал Бекбаулова">
+        </div>
+
+        <div class="about-content">
+
+            <p class="subtitle">О НАШЕЙ КОМПАНИИ</p>
+
+            <h2>
+                В каждом подарке<br>
+                есть частичка<br>
+                <span>тепла</span>
+            </h2>
+
+            <p>
+                «Тойбастар» — это подарки, созданные
+                с вниманием к каждой детали.
+                Мы стремимся сделать ваши особенные
+                моменты ещё приятнее.
+            </p>
+
+            <div class="director">
+                <h3>Самал Бекбаулова</h3>
+                <span>Директор компании «Тойбастар»</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="order-section">
+
+        <p class="subtitle">ВАШИ ОСОБЕННЫЕ МОМЕНТЫ</p>
+
+        <h2>
+            Подарите близким<br>
+            незабываемые эмоции
+        </h2>
+
+        <p>
+            Подберём красивую подарочную корзину
+            специально для вашего события.
+        </p>
+
+        <a href="#contacts" class="main-button">
+            Оформить заказ →
+        </a>
+
+    </section>
+
+
+    <section class="contacts" id="contacts">
+
+        <div class="contacts-content">
+            <p class="subtitle">СВЯЖИТЕСЬ С НАМИ</p>
+
+            <h2>
+                Будем рады<br>
+                вашему заказу
+            </h2>
+
+            <p>
+                Напишите нам, чтобы узнать подробности
+                и подобрать подходящий подарок.
+            </p>
+        </div>
+
+        <div class="contacts-buttons">
+
+            <a href="https://www.instagram.com/korzina.astana.toibastar/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Instagram ↗
+            </a>
+
+            <a href="https://wa.me/7XXXXXXXXXX"
+               target="_blank"
+               rel="noopener noreferrer">
+                WhatsApp ↗
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <h3>TOIBASTAR</h3>
+
+    <p>Подарки с теплом и заботой</p>
+
+    <span>© 2026 Тойбастар. Все права защищены.</span>
+
+</footer>
